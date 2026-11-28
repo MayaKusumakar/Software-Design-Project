@@ -90,10 +90,46 @@ Already answered in the build (`ITSAppUsesNonExemptEncryption = NO`), so App Sto
 
 ## App Review information
 - **Sign-in required:** No
-- **Notes:**
-  > No account or sign-in. The app starts empty and keeps all data on the device; it makes no network requests.
-  > To see Smart Suggestions: open the Ideas tab, type an idea (for example "Go for a walk") and tap Add. Go back to the Calendar tab. Yellow dotted blocks appear in the free time of today (between 8 AM and 10 PM, only time that hasn't passed) and of the following days. Tap the + on one to add it as a "maybe" plan, or tap the block to see all options for that free time. Press and hold a plan to move it.
 - **Contact:** your name, phone and email (only Apple sees these)
+- **Notes:** paste the text below. It answers the six questions App Review asked for (Guideline 2.1, Information Needed). Fill in the three placeholders in part 1 first. It is about 2,600 characters; the limit is 4,000.
+
+```text
+1. SCREEN RECORDING
+Link: [PASTE LINK HERE]
+Recorded on [iPhone model] with iOS [version]. It begins at the Home Screen, launches the app and shows the typical flow. The app has no accounts, no content shared between users and no paid content, so there are no login, account deletion, reporting or purchase flows.
+
+2. PURPOSE AND AUDIENCE
+Maybe Calendar is a personal calendar for the plans you've committed to and the ones you might do. Regular calendars only hold commitments, so tentative plans and "someday" activities get forgotten, or they block off time that may be needed for something else. Maybe Calendar keeps maybes on a separate see-through layer that can be shown or hidden, keeps a list of ideas with no date, and suggests those ideas in the free gaps of the day. It is for anyone who manages their own schedule, such as students and busy people, who wants to keep track of possible plans and make time for things they want to do.
+
+3. HOW TO USE IT
+No account, login or sample files are needed. The app opens to an empty calendar, and all data stays on the device.
+- Add a plan: on the Calendar tab, tap an empty time. Under "Is this happening for sure?" choose Confirmed (solid block) or Potential (a maybe: see-through with a dashed border), then tap Save.
+- Add ideas: open the "Your ideas" tray at the bottom of the calendar and tap a starter idea, or open the Ideas tab, type an idea (for example "Go for a walk") and tap Add.
+- Smart Suggestions: on the Calendar tab, yellow dotted blocks appear in free time between 8 AM and 10 PM that hasn't passed yet. Late in the day, swipe to tomorrow. Tap + on a suggestion to add it as a maybe, or tap the block to see every option for that free time.
+- Commit to a maybe: tap + on a dashed plan. It turns solid.
+- Show or hide maybes: tap the eye button.
+- Move or resize: press and hold a plan, then drag it. Drag its bottom edge to change its length.
+- Schedule an idea: drag an idea from the tray onto a time.
+- Month and year views: tap the month name.
+
+4. EXTERNAL SERVICES
+None. The app makes no network requests and uses no third-party services or SDKs: no data providers, authentication, payments, analytics, ads or AI services. It uses only Apple frameworks (SwiftUI, Foundation, TipKit). Suggestions are worked out on the device from the user's own ideas and plans.
+
+5. REGIONAL DIFFERENCES
+None. The app works the same in every region where it is available. It is in English.
+
+6. REGULATED INDUSTRY OR THIRD-PARTY MATERIAL
+Not applicable. The app is not in a regulated industry and contains no protected third-party material.
+```
+
+### Screen recording for App Review
+App Review asked for a recording made on a physical iPhone running the latest iOS. It must start with launching the app.
+
+1. Install the submitted build on your iPhone with TestFlight (internal testing), or run it from Xcode.
+2. Update the iPhone to the latest iOS and turn on Do Not Disturb, so no notifications appear in the video.
+3. Start Screen Recording from Control Center on the Home Screen, then open the app.
+4. Show: the empty calendar, adding a confirmed plan, adding a potential plan, adding ideas, a suggestion appearing in free time and adding it with +, tapping a suggestion to see all options, committing to a maybe, hiding and showing maybes, dragging a plan, dragging an idea from the tray, and the month view. Record before about 8 PM so today still has free time for suggestions.
+5. Upload the video with a share link that works without signing in (iCloud Drive or Google Drive set to "anyone with the link", or an unlisted YouTube video) and paste the link into part 1 of the notes.
 
 ## Version
 1.0 (build 1). For each new upload, raise the build number in Xcode (target → General → Build).
