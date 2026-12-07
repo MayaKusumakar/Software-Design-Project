@@ -1,5 +1,7 @@
 # Maybe Calendar
 
+View on the app store! : [Download Here](https://apps.apple.com/us/app/maybe-calendar/id6836021583)
+
 A personal iOS calendar for keeping track of both the plans you've committed to **and** the ones you might do, and for actually making time for the things you want to do. Tentative plans live on a separate "potential" layer you can show or hide, a dateless **Ideas** list holds activities you want to make time for, and **Smart Suggestions** finds your free time and fills it with ideas that fit.
 
 Built natively in Swift with SwiftUI.
